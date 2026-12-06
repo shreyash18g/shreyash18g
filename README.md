@@ -11,6 +11,16 @@
 
 <br/>
 
+<img src="assets/sec-about.svg" alt="About me" width="100%"/>
+
+- 🎓 Student at **IIIT Gwalior**, graduating in 2027
+- ⚙️ I build **backend and systems software** in Python and C++, and enjoy knowing how things work under the hood
+- 🧠 Also into **machine learning** and **problem solving** (DSA is my happy place)
+- 🌱 Always building something new from scratch
+- 📫 Best way to reach me: **shreyashgupta1809@gmail.com**
+
+<br/>
+
 <img src="assets/sec-work.svg" alt="Featured work" width="100%"/>
 
 <p align="center">
