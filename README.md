@@ -6,11 +6,10 @@
 
 <a href="https://www.linkedin.com/in/shreyash2004/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="52"/></a>
 <a href="mailto:shreyashgupta1809@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="52"/></a>
-<a href="https://leetcode.com/u/hello_boi/"><img src="assets/btn-leetcode.svg" alt="LeetCode" height="52"/></a>
 
 <br/><br/>
 
-I like building things from scratch to see how they really work: a Redis-style database in C++, an online judge that runs untrusted code in Docker, and vision models small enough to run at the edge.
+I like building things from scratch to see how they really work: a Redis-style database in C++ and an online judge that runs untrusted code in Docker.
 
 </div>
 
