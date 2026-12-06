@@ -1,28 +1,107 @@
-![MasterHead](https://res.cloudinary.com/superfolio/image/upload/v1620689979/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f63362f33332f63322f63363333633230656465383266306530636564376435373064626533613166332e676966_yjuh2s.gif)
-<h1>Hi 👋, I'm Shreyash</h1>
+<div align="center">
 
-<h3>AI/ML Developer</h3>
+<img src="assets/header.svg" alt="Shreyash Gupta — backend and systems engineer, computer vision researcher" width="100%"/>
 
-<p align="center">🚀 Aspiring AI/ML Developer and Data Science Enthusiast 📊 Passionate student dedicated to mastering the realms of Artificial Intelligence, Machine Learning, and Data Science. 🤖📊 Proficient in harnessing the power of Python libraries to create innovative solutions and algorithms that drive meaningful insights from complex data sets. 🐍💡 Equipped with a strong foundation in data structures and algorithms, data visualization is my canvas for storytelling, where I transform raw data into captivating visual narratives, making complex information accessible and engaging to a wider audience. Proficient in advanced Computer Vision techniques, I thrive on solving intricate problems in image processing and pattern recognition. Actively seeking opportunities to collaborate, learn, and contribute to real-world AI and data projects, let's connect and explore the endless possibilities at the intersection of data and intelligence! 🌐🤝 <b>#AI #MachineLearning #DataScience #Python #DataVisualization #ComputerVision #Algorithm #StudentAtHeart.</b></p>
-<br></br>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/5046cb083418fd1922b7f5990e594c3bb06f5d87e5516cd8839ae0aa48b3aec4/68747470733a2f2f696d616765732e73717561726573706163652d63646e2e636f6d2f636f6e74656e742f76312f3537363966633430316236333162616231616464623261622f313534313538303631313632342d5445363451474b524a4738535741495553374e532f6b6531375a77644742546f6464493870446d34386b506f73776c7a6a53564d4d2d53784f703743563539425a772d7a505067646e346a557756634a45315a7657515578776b6d794578676c4e714770304976544a5a616d574c49327a76595748384b332d735f3479737a63703272795449304871544f6161556f68724938504936465879386339505774426c7141566c555335697a7064634958445a71445976707252715a32395077306f2f636f64696e672d667265616b2e676966" />
+<br/>
 
+<a href="https://www.linkedin.com/in/shreyash2004/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="52"/></a>
+<a href="mailto:shreyashgupta1809@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="52"/></a>
+<a href="https://leetcode.com/u/hello_boi/"><img src="assets/btn-leetcode.svg" alt="LeetCode" height="52"/></a>
 
-- 🌱 I’m currently learning **Django** and **Generative AI**.
+</div>
 
-- 💬 Ask me about **Machine Learning, Deep Learning, Computer Vision**
+<br/>
 
-- 📫 How to reach me **shreyashgupta1809@gmail.com**
+<img src="assets/sec-about.svg" alt="About me" width="100%"/>
 
-- 🌍 Based in India
-<br></br>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shreyash gupta" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shreyash gupta" height="30" width="40" /></a>
-<a href="https://instagram.com/sshhr.ey" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sshhr.ey" height="30" width="40" /></a>
+I like understanding systems well enough to **build them from scratch**: a Redis-style database in C++ on raw sockets, an online judge that runs untrusted code inside Docker sandboxes. On the research side, I work on making underwater debris detectors accurate *and* fast enough for edge hardware.
+
+- 🎓 **Integrated BTech + MTech in IT** at **IIIT Gwalior** (2022 – 2027)
+- 🔬 **Research Intern** at ABV-IIITM Gwalior: YOLO26m for real-time marine debris detection. Paper **under review at *Marine Pollution Bulletin*** (Elsevier)
+- ⚙️ **Backend & systems:** Django/DRF, Celery, Redis, PostgreSQL, Docker, plus C++ down to the TCP socket
+- 🏅 Selected for **Amazon ML Summer School 2026** (3,000 students out of 130,000+ applicants)
+- 📫 Reach me at **shreyashgupta1809@gmail.com**
+
+<br/>
+
+<img src="assets/sec-numbers.svg" alt="By the numbers" width="100%"/>
+
+<img src="assets/metrics.svg" alt="32K+ ops/sec, 74.43% mAP@0.5, 4.2 ms edge inference, 700+ concurrent requests, LeetCode 1850+" width="100%"/>
+
+<br/>
+
+<img src="assets/sec-work.svg" alt="Featured work" width="100%"/>
+
+<p align="center">
+  <a href="https://github.com/shreyash18g/CodeAlly"><img src="assets/card-codeally.svg" alt="CodeAlly: scalable online judge backend" width="49%"/></a>
+  <a href="https://github.com/shreyash18g/redis-from-scratch"><img src="assets/card-redis.svg" alt="redis-from-scratch: Redis-inspired database in C++" width="49%"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="assets/research.svg" alt="Research: edge-optimized underwater debris detection" width="100%"/>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=shreyash18g&show_icons=true&locale=en&layout=compact" alt="shreyash18g" /></p>
+<br/>
+
+<img src="assets/sec-inside.svg" alt="Under the hood" width="100%"/>
+
+<p align="center">
+  <a href="https://github.com/shreyash18g/CodeAlly"><img src="assets/arch-codeally.svg" alt="CodeAlly architecture" width="100%"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/shreyash18g/redis-from-scratch"><img src="assets/arch-redis.svg" alt="redis-from-scratch architecture" width="100%"/></a>
+</p>
+
+<br/>
+
+<img src="assets/sec-stack.svg" alt="Tech stack" width="100%"/>
+
+<img src="assets/stack.svg" alt="Languages, backend and systems, machine learning, data and infra, core CS, tools" width="100%"/>
+
+<br/>
+
+<img src="assets/sec-wins.svg" alt="Achievements" width="100%"/>
+
+| Milestone | Detail |
+|---|---|
+| 🧩 **1850+ LeetCode rating** | 900+ problems solved across coding platforms |
+| 🥇 **Amazon ML Summer School 2026** | One of 3,000 students chosen from 130,000+ applicants |
+| 🎯 **JEE Main 2022: 99th percentile** | All-India, among 1 million+ candidates |
+| 🏆 **AASF programming contests** | Top 5 ranks multiple times (college programming club) |
+| 🥷 **Coding Ninjas Top Performer** | 99% in C++ and 90% in DSA coursework |
+
+<details>
+<summary><b>🧪 More experiments</b>: earlier ML & computer-vision projects</summary>
+<br/>
+
+| Repo | What it does |
+|---|---|
+| [**Gesture_Volume_Control**](https://github.com/shreyash18g/Gesture_Volume_Control) | Adjusts system volume from webcam hand gestures (OpenCV + MediaPipe) |
+| [**Brain_Tumor_Classification_app**](https://github.com/shreyash18g/Brain_Tumor_Classification_app) | Classifies brain tumors from MRI scans with deep neural networks |
+| [**Resume-Screening-App**](https://github.com/shreyash18g/Resume-Screening-App) | Reads PDF/TXT resumes, classifies the career domain and suggests job roles |
+| [**Urban_sound_classification**](https://github.com/shreyash18g/Urban_sound_classification) | Classifies city sounds such as traffic and music |
+
+</details>
+
+<br/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shreyash18g/shreyash18g/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyash18g/shreyash18g/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/shreyash18g/shreyash18g/output/github-snake-dark.svg" width="100%"/>
+</picture>
+
+</div>
+
+<br/>
+
+<img src="assets/sec-connect.svg" alt="Let's connect" width="100%"/>
+
+<p align="center">
+  Open to internships, research collaborations and interesting systems problems.<br/>
+  The fastest way to reach me is email, and I'm happy to talk shop about databases, backends or vision models.
+</p>
+
+<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%"/>
